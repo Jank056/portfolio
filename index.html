@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sebastien Fregeau — AI Solutions Engineer</title>
+  <meta name="description" content="I build custom AI solutions end-to-end — chatbots, dashboards, and automation workflows. From broken prototype to working system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav id="nav">
+    <div class="wrap">
+      <div class="logo">sebastien<span>.</span>ai</div>
+      <div class="links">
+        <a href="#work">Work</a>
+        <a href="#architecture">Approach</a>
+        <a href="#stack">Stack</a>
+        <a href="#demo">Live Demo</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span> Available for AI consulting</span>
+      <h1>AI that <span class="grad">does the work</span> — built to fit your business.</h1>
+      <p class="lead">
+        I design and build custom AI solutions that take real tasks off your team's plate:
+        assistants that answer from your own data, dashboards that surface what matters, and
+        automations that run quietly in the background. Scoped to your goals, built to scale,
+        and handed over clean — not a black box.
+      </p>
+      <div class="cta">
+        <a href="#contact" class="btn btn-primary">Start a project →</a>
+        <a href="#work" class="btn btn-ghost">See the outcomes</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="wrap">
+      <div class="shead reveal">
+        <span class="tag">// outcomes, not demos</span>
+        <h2>What this looks like in practice</h2>
+        <p>Each of these started as a vague goal and became a running system —
+           designed as independent, swappable parts so it can grow and be maintained,
+           not a black box that breaks when you touch it.</p>
+      </div>
+      <div class="work-grid">
+
+        <article class="work-card reveal">
+          <span class="kind">Media company · automation</span>
+          <h3>Hours of manual editing, automated away</h3>
+          <p><strong>The problem:</strong> a content team spending days transcribing, clipping, and
+             captioning by hand.<br/>
+             <strong>What I built:</strong> an automated media pipeline — transcription, smart clipping,
+             captioning, AI-assisted edits — with dashboards to run it. Built as separate stages so each
+             could be improved or rerun on its own.<br/>
+             <strong>Result:</strong> manual editing time cut dramatically; the team ships more, faster.</p>
+          <div class="chips"><span>LLMs</span><span>WhisperX</span><span>workflow automation</span><span>dashboards</span></div>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="kind">Private / on-prem AI</span>
+          <h3>AI that runs on your servers, not a vendor's</h3>
+          <p><strong>The case:</strong> when data can't leave the building and per-token API bills don't fit
+             the budget.<br/>
+             <strong>What I built:</strong> a fully local generation pipeline — language model → speech →
+             imagery → final output — composed of independent services, each doing one job. No data leaves
+             the machine; no metered API costs.<br/>
+             <strong>Why it matters:</strong> the blueprint for privacy-sensitive AI in healthcare, legal,
+             and finance.</p>
+          <div class="chips"><span>local LLMs</span><span>self-hosted</span><span>GPU pipeline</span><span>Docker</span><span>service-based</span></div>
+        </article>
+
+        <article class="work-card reveal">
+          <span class="kind">Agentic system · decision-making</span>
+          <h3>A system that researches and decides on its own</h3>
+          <p><strong>The idea:</strong> go beyond one-shot prompting to AI that does multi-step work
+             reliably.<br/>
+             <strong>What I built:</strong> an agent that ingests live sources, runs retrieval over its own
+             knowledge base, produces structured output, and <em>self-corrects</em> in a loop — with
+             guardrails so it fails safely instead of confidently-wrong.<br/>
+             <strong>Why it matters:</strong> the pattern behind AI you can actually trust with real work.</p>
+          <div class="chips"><span>RAG</span><span>agent loops</span><span>vector search</span><span>self-correction</span><span>guardrails</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" style="background:var(--bg-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="shead reveal">
+        <span class="tag">// capabilities</span>
+        <h2>What I work with</h2>
+        <p>I care about the outcome, not the logo — but here's the toolkit I reach for.</p>
+      </div>
+      <div class="stack-grid">
+
+        <div class="stack-card reveal">
+          <h3><span class="ic">🧠</span> AI &amp; LLMs</h3>
+          <ul><li>Claude / OpenAI APIs</li><li>tool use</li><li>RAG</li><li>local models (Ollama / vLLM)</li><li>Qwen &amp; open models</li><li>prompt &amp; context design</li></ul>
+        </div>
+
+        <div class="stack-card reveal">
+          <h3><span class="ic">⚙️</span> Agents &amp; orchestration</h3>
+          <ul><li>agent loops</li><li>LangGraph</li><li>MCP</li><li>n8n</li><li>multi-step pipelines</li><li>self-correction</li></ul>
+        </div>
+
+        <div class="stack-card reveal">
+          <h3><span class="ic">📊</span> Solutions &amp; UI</h3>
+          <ul><li>custom dashboards</li><li>Streamlit</li><li>chatbots</li><li>FastAPI</li><li>internal tools</li></ul>
+        </div>
+
+        <div class="stack-card reveal">
+          <h3><span class="ic">🔧</span> Infra &amp; data</h3>
+          <ul><li>Docker</li><li>Python</li><li>Postgres / pgvector</li><li>ChromaDB</li><li>GPU pipelines</li><li>self-hosting</li></ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE -->
+  <section id="architecture" style="background:var(--bg-soft); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="shead reveal">
+        <span class="tag">// how I build</span>
+        <h2>Designed to scale &amp; to hand over</h2>
+        <p>I don't build one tangled program. I design solutions as independent building blocks —
+           each does one job, talks to the others through clean connections, and can be improved,
+           replaced, or scaled on its own. Here's the shape of a typical AI solution I'd build for you.
+           Hover a block to see what it does.</p>
+      </div>
+
+      <div class="arch reveal" id="arch">
+        <div class="arch-row">
+          <div class="arch-node" data-info="Where your people and apps connect — a chat widget, dashboard, or your existing software. Clean and simple; all the complexity lives behind it.">
+            <span class="an-ic">🪟</span><span class="an-t">Interface</span><span class="an-s">chat · dashboard · your app</span>
+          </div>
+        </div>
+        <div class="arch-arrow">↓</div>
+        <div class="arch-row">
+          <div class="arch-node accent" data-info="The coordinator. Receives requests, decides what needs to happen, and routes work to the right place. Swap the AI model behind it without touching anything else.">
+            <span class="an-ic">🧠</span><span class="an-t">Orchestration / Agent</span><span class="an-s">routing · reasoning · guardrails</span>
+          </div>
+        </div>
+        <div class="arch-arrow">↓ <span class="arch-lbl">queued so heavy work scales</span></div>
+        <div class="arch-row triple">
+          <div class="arch-node" data-info="Pulls relevant facts from YOUR documents and data so the AI answers from your knowledge — not the open internet. This is the RAG layer.">
+            <span class="an-ic">🔎</span><span class="an-t">Retrieval (RAG)</span><span class="an-s">your data · vector search</span>
+          </div>
+          <div class="arch-node" data-info="The AI model itself — cloud (Claude/OpenAI) or running privately on your own hardware. Interchangeable: pick by cost, privacy, and quality needs.">
+            <span class="an-ic">⚡</span><span class="an-t">AI Models</span><span class="an-s">cloud or on-prem</span>
+          </div>
+          <div class="arch-node" data-info="Connects the AI to your real tools — CRMs, databases, APIs, email. This is what turns a chatbot into something that actually does work.">
+            <span class="an-ic">🔌</span><span class="an-t">Tools &amp; Integrations</span><span class="an-s">your systems · APIs</span>
+          </div>
+        </div>
+        <div class="arch-arrow">↓</div>
+        <div class="arch-row">
+          <div class="arch-node" data-info="Where state lives — conversations, documents, results. Standard, trusted databases so it scales far past what most businesses ever need.">
+            <span class="an-ic">🗄️</span><span class="an-t">Data &amp; Storage</span><span class="an-s">Postgres · vector DB · files</span>
+          </div>
+          <div class="arch-node" data-info="So you're never flying blind — logging, health checks, and alerts. You'll know it's working, and know fast if something needs attention.">
+            <span class="an-ic">📈</span><span class="an-t">Monitoring</span><span class="an-s">logs · health · alerts</span>
+          </div>
+        </div>
+        <div class="arch-info" id="archInfo">Hover any block above to see what it does and why it's separate.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE DEMO -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="shead reveal">
+        <span class="tag">// interactive</span>
+        <h2>Try a live demo</h2>
+        <p>A small assistant that answers questions about my work and what I can build for you.
+           Runs right here in your browser — same pattern I build for clients who want AI
+           on their own data.</p>
+      </div>
+
+      <div class="demo-shell reveal">
+        <div class="demo-bar">
+          <span class="d r"></span><span class="d y"></span><span class="d g"></span>
+          <span class="title">assistant.sebastien.ai</span>
+        </div>
+        <div class="chatlog" id="chatlog"></div>
+        <div class="demo-input">
+          <input id="chatinput" type="text" placeholder="Ask about my work, stack, or what I could build…" autocomplete="off" />
+          <button class="btn btn-primary" id="chatsend">Send</button>
+        </div>
+      </div>
+      <div class="demo-chips" id="suggest"></div>
+      <p class="demo-note">Demo runs client-side on a small knowledge base — no server, no API key. The production version connects to your data.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap reveal">
+      <span class="tag" style="font-family:var(--mono);color:var(--accent-3)">// let's build</span>
+      <h2>Have a system that needs to <span class="grad">actually work?</span></h2>
+      <p>Tell me what you're trying to build — or what broke. I'll tell you straight whether
+         I can help and how I'd approach it.</p>
+      <a href="mailto:sfregeau56@gmail.com?subject=AI%20project%20inquiry" class="btn btn-primary">Email me →</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="yr"></span> Sebastien Fregeau</span>
+      <span>Built from scratch — no framework, no tracker, hosted free.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
